@@ -33,6 +33,7 @@ QCAlgorithm.AddEquity/AddData → SubscriptionManager / DataManager (Engine/Data
 2. Confirm the line numbers in source before quoting them.
 3. Always state where backtest and live behavior differ.
 4. For a working example, search `Algorithm.CSharp/` (e.g. `CustomDataRegressionAlgorithm.cs`, `*WarmUp*`, `*Consolidat*`) and the fake live source `Engine/DataFeeds/Queues/FakeDataQueue.cs`.
+5. Only if the user explicitly asks about capturing live data to AWS (S3 Parquet, Kinesis/Firehose) or building a cloud data lake for backtests, also load `lean-aws-deployment` ([market data lake](../lean-aws-deployment/references/market-data-lake.md)).
 
 ## Official docs (via `lean-api-docs`)
 Writing Algorithms › Securities, Universes, Importing Data, Consolidating Data, Historical Data (incl. Warm Up Periods), Live Trading › Data Providers; LEAN Engine › Data Format (on-disk layout); LEAN Engine › Contributions › Brokerages › Enabling Live Data Streaming (the `IDataQueueHandler` recipe).

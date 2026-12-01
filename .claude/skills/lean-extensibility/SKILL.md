@@ -21,7 +21,7 @@ description: 'Recipes for customizing and extending QuantConnect LEAN. Use when 
    - [Custom indicators](./references/custom-indicators.md): base classes, compiled skeletons, `QCAlgorithm.Indicators.cs` helpers, `CommonIndicatorTests<T>`. For what existing indicators measure and how they compare (to decide whether you need a custom one at all), use `lean-indicator-concepts`.
    - [Log, result, and messaging handlers](./references/logging-results-messaging.md): includes the verified path an algorithm's `Log()` call takes to `ILogHandler` (for database logging).
    - [Trading models and Algorithm Framework](./references/trading-models-and-framework.md)
-   - [Brokerages, custom data, providers, object store, plugin DLLs](./references/brokerages-data-plugins.md)
+   - [Brokerages, custom data, providers, object store, plugin DLLs](./references/brokerages-data-plugins.md). Only if the user explicitly asks to back the object store with AWS (DynamoDB, DocumentDB, ElastiCache, S3) or host LEAN on AWS, also load `lean-aws-deployment` ([state persistence](../lean-aws-deployment/references/state-persistence.md)).
 3. Copy the named existing implementation instead of starting from scratch, and check its signatures in the current source.
 4. Cite the official docs via `lean-api-docs`. Key pages: Writing Algorithms › Indicators › Custom Indicators, Reality Modeling (Trade Fills, Slippage, Transaction Fees, Brokerages, Buying Power), Algorithm Framework, Logging, Object Store; LEAN Engine › Contributions (Indicators, Datasets, Brokerages) for adding features to LEAN itself.
 5. Point to the tests to mirror (`Tests/Indicators/`, `Tests/Common/`, `Tests/Engine/`) and suggest a small regression algorithm to prove the change.

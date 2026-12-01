@@ -13,6 +13,7 @@ Turn a customization goal into a concrete, minimal change plan. Don't implement 
 2. **Look it up.** Check the change maps first:
    - `lean-extensibility` → [change map](../lean-extensibility/references/change-map.md)
    - `lean-data-pipeline` → [change map](../lean-data-pipeline/references/change-map.md)
+   - Only when the user explicitly asks about AWS hosting or reusing LEAN in their own bot: `lean-aws-deployment` → [build vs reuse LEAN](../lean-aws-deployment/references/build-vs-reuse-lean.md)
 3. **Check the official docs.** Use the `lean-api-docs` skill to find the docs page for the extension point. Pages under `03 Writing Algorithms/24 Reality Modeling` and `06 LEAN Engine/02 Contributions` often contain the intended recipe and examples.
 4. **Check against the code.** Open the interface and the default implementation, and confirm the members and the config key or setter that selects it.
 5. **Pick the least invasive option.** In order of preference:
